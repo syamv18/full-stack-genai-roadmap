@@ -19,11 +19,11 @@ export default function Home() {
       <div className="divider" />
       <WeeklyRoadmap />
       <div className="divider" />
-      <RealityCheck />
-      <div className="divider" />
       <CapstoneProjects />
       <div className="divider" />
       <ToolsEcosystem />
+      <div className="divider" />
+      <RealityCheck />
       <div className="divider" />
       <HiringReadiness />
       <div className="divider" />
